@@ -1,0 +1,27 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Generated Backend Data & Local SQLite DB (auto-created on startup)
+backend/data/*.csv
+backend/data/*.json
+backend/data/*.pkl
+backend/db/*.db
+backend/db/*.sqlite*
+
+# Node & Frontend Build Artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Logs & OS Files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
